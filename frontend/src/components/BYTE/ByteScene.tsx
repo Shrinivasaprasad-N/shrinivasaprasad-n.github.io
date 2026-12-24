@@ -1,4 +1,4 @@
-import { Component, type ReactNode, useEffect, useState } from 'react';
+import { Component, Suspense, type ReactNode, useEffect, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { ContactShadows } from '@react-three/drei';
 import type { ByteAccessoryKey, ByteAnimationState, ByteExpression } from '../../config/byteConfig';
@@ -44,6 +44,7 @@ function isWebGLSupported(): boolean {
 export default function ByteScene(props: ByteSceneProps) {
   const [webglOk, setWebglOk] = useState(true);
   const [tabVisible, setTabVisible] = useState(true);
+  const [canvasReady, setCanvasReady] = useState(false);
 
   useEffect(() => {
     setWebglOk(isWebGLSupported());
@@ -77,8 +78,15 @@ export default function ByteScene(props: ByteSceneProps) {
             e.preventDefault();
             setWebglOk(false);
           });
+          setCanvasReady(true);
         }}
-        style={{ width: '100%', height: '100%', display: 'block' }}
+        style={{
+          width: '100%',
+          height: '100%',
+          display: 'block',
+          opacity: canvasReady ? 1 : 0,
+          transition: 'opacity 260ms ease-out',
+        }}
       >
         <hemisphereLight args={['#FFFDF8', '#1B274A', 1.45]} />
         <directionalLight position={[3.8, 5.2, 5.5]} intensity={1.95} color="#FFF9EF" castShadow />
@@ -86,7 +94,9 @@ export default function ByteScene(props: ByteSceneProps) {
         <directionalLight position={[0, 2.0, -5]} intensity={1.05} color="#FFFFFF" />
         <pointLight position={[1.4, -0.4, 3.2]} intensity={0.42} color="#F38C2B" />
 
-        <ByteCharacter {...props} />
+        <Suspense fallback={null}>
+          <ByteCharacter {...props} />
+        </Suspense>
 
         <ContactShadows
           position={[0, -0.96, 0]}

@@ -11,12 +11,14 @@ import {
 import { useActiveSection } from '../../hooks/useActiveSection';
 import { useByteAnimation } from '../../hooks/useByteAnimation';
 import type { ByteLiveRefs } from './ByteCharacter';
-import { ByteFallback } from './ByteFallback';
 import { ByteInteractionPanel } from './ByteInteractionPanel';
 import { ByteSettings } from './ByteSettings';
 import { ByteSpeechBubble } from './ByteSpeechBubble';
 
-const ByteScene = lazy(() => import('./ByteScene'));
+const loadByteScene = () => import('./ByteScene');
+const ByteScene = lazy(loadByteScene);
+// Kick off chunk prefetch immediately so the real 3D scene is ready ASAP
+void loadByteScene();
 
 export interface ByteExternalEvent {
   type: 'contact-focus' | 'contact-success';
@@ -1017,16 +1019,7 @@ export function ByteController({
             title={`Click BYTE to explore ${contextLabel}`}
             className="pointer-events-auto relative block h-full w-full rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-accent focus-visible:ring-offset-2"
           >
-            <Suspense
-              fallback={
-                <ByteFallback
-                  animState={animState}
-                  accessory={accessory}
-                  isTalking={isTalking}
-                  reducedMotion={reducedMotion}
-                />
-              }
-            >
+            <Suspense fallback={null}>
               <ByteScene
                 animState={animState}
                 expression={expression}
