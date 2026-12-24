@@ -1,0 +1,35 @@
+# Environment variables
+.env
+backend/.env
+frontend/.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local SQLite database & runtime uploads (remove media/* from gitignore only if you want versioned uploads)
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
+backend/data/.dev_secret
+frontend/*.tsbuildinfo
+backend/media/profile/*
+backend/media/resumes/*
+backend/media/projects/*
+!backend/media/profile/.gitkeep
+!backend/media/resumes/.gitkeep
+!backend/media/projects/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

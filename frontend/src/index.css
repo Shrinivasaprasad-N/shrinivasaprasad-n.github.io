@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-navy: #1B274A;
+  --color-navy-deep: #121B35;
+  --color-sandal: #E7D7BA;
+  --color-sandal-light: #F4EDE0;
+  --color-sandal-cream: #FAF6EE;
+  --color-orange: #F38C2B;
+  --color-orange-hover: #DD781B;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-sandal-cream);
+  color: var(--color-navy);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.bg-navy-grid {
+  background-image:
+    linear-gradient(to right, rgba(231, 215, 186, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(231, 215, 186, 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-sandal-dots {
+  background-image: radial-gradient(rgba(27, 39, 74, 0.09) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
