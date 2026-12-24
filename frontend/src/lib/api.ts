@@ -16,6 +16,16 @@ import type {
   Skill,
 } from '../types';
 
+import {
+  askStaticByte,
+  getStaticGitHub,
+  getStaticPortfolio,
+  getStaticTTSStatus,
+  submitStaticContact,
+} from './staticAdapter';
+
+const IS_STATIC_MODE = import.meta.env.VITE_STATIC_MODE === 'true';
+
 const DEFAULT_HEADERS: Record<string, string> = {
   'X-Requested-With': 'XMLHttpRequest',
 };
@@ -47,13 +57,16 @@ async function request<T>(url: string, options: RequestInit = {}): Promise<T> {
 
 export const api = {
   // Public
-  getPortfolio: () => request<PortfolioPayload>('/api/portfolio'),
-  getGitHub: () => request<GitHubData>('/api/github'),
+  getPortfolio: () =>
+    IS_STATIC_MODE ? getStaticPortfolio() : request<PortfolioPayload>('/api/portfolio'),
+  getGitHub: () => (IS_STATIC_MODE ? getStaticGitHub() : request<GitHubData>('/api/github')),
   submitContact: (payload: { name: string; email: string; subject: string; message: string }) =>
-    request<{ success: boolean; message: string }>('/api/contact', {
-      method: 'POST',
-      body: JSON.stringify(payload),
-    }),
+    IS_STATIC_MODE
+      ? submitStaticContact(payload)
+      : request<{ success: boolean; message: string }>('/api/contact', {
+          method: 'POST',
+          body: JSON.stringify(payload),
+        }),
 
   // Auth
   me: () => request<{ authenticated: boolean; user: AdminUser | null }>('/api/auth/me'),
@@ -230,11 +243,14 @@ export const api = {
 
   // BYTE Mascot Q&A, Neural TTS & Settings
   askByte: (payload: { question: string; activeSection: string; activeProject?: string | null }) =>
-    request<{ answer: string; topic: string; animation: string; matched: boolean }>('/api/byte/ask', {
-      method: 'POST',
-      body: JSON.stringify(payload),
-    }),
-  getByteTTSStatus: () => request<ByteTTSStatus>('/api/byte/tts/status'),
+    IS_STATIC_MODE
+      ? askStaticByte(payload)
+      : request<{ answer: string; topic: string; animation: string; matched: boolean }>('/api/byte/ask', {
+          method: 'POST',
+          body: JSON.stringify(payload),
+        }),
+  getByteTTSStatus: () =>
+    IS_STATIC_MODE ? getStaticTTSStatus() : request<ByteTTSStatus>('/api/byte/tts/status'),
   synthesizeByteTTS: (text: string) =>
     request<{
       provider: string;

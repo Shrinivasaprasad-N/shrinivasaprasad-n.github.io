@@ -1,0 +1,1104 @@
+{
+  "activeResume": {
+    "downloadUrl": "./assets/resume.pdf",
+    "fileSize": 80607,
+    "id": 1,
+    "isActive": true,
+    "mimeType": "application/pdf",
+    "originalName": "SHRINI_s_Resume (4).pdf",
+    "previewUrl": "./assets/resume.pdf",
+    "uploadedAt": "2026-12-24T09:02:58.075270+00:00"
+  },
+  "byteSettings": {
+    "accessories": {
+      "cropconnect": true,
+      "datastow": true,
+      "fancistore": true,
+      "raitha-rakshe": true,
+      "redflow": true
+    },
+    "animations": {
+      "celebrating": true,
+      "coding": true,
+      "flying": true,
+      "idle": true,
+      "landing": true,
+      "pointing": true,
+      "reading": true,
+      "sleeping": true,
+      "talking": true,
+      "thinking": true,
+      "thoughtful": true,
+      "walking": true,
+      "waving": true
+    },
+    "autoIntro": false,
+    "characterScale": 1.0,
+    "cursorAwareness": true,
+    "enableFlying": true,
+    "enableIdle": true,
+    "enableInteractionAnimations": true,
+    "enableMobileAnimations": true,
+    "enableProjectAnimations": true,
+    "enabled": true,
+    "explanations": {
+      "projects": {
+        "cropconnect": {
+          "detailed": "It provides dedicated workflows for both farmers and buyers, making it simpler to list produce and run transparent price bidding. Shrinivasaprasad developed CropConnect as an independent academic project—distinct from Raitha Rakshe—and earned a college-level certification for his work.",
+          "overview": "CropConnect is a digital agricultural marketplace that connects farmers directly with buyers through product listings, bidding, and online auctions.",
+          "technical": "Built with Python, Flask, MongoDB, HTML, CSS, and JavaScript, CropConnect uses document-based storage in MongoDB to manage role-specific farmer and buyer workflows, produce listings, bids, and auction states.",
+          "title": "CropConnect"
+        },
+        "datastow": {
+          "detailed": "Co-developed by Shrinivasaprasad inside a two-member team at Turya Tech Solutions, DataStow represents hands-on startup product engineering. He contributed to feature implementation, debugging, and software testing. Notably, DataStow was selected for the final round of the Elevate Karnataka program, with results awaited as of the latest resume.",
+          "overview": "DataStow is an enterprise data management and analytics platform built to help large, data-driven organizations organize, retrieve, and analyze their information efficiently.",
+          "technical": "His engineering work focused on practical feature delivery, issue diagnosis, and testing across enterprise document and data workflows within a lean startup team, keeping proprietary internals private.",
+          "title": "DataStow"
+        },
+        "fancistore": {
+          "detailed": "Many offline retailers want an online presence without building expensive custom software. FanciStore solves that with an integrated ecosystem: a customer shopping app called Boutique, an enterprise app for shop owners, and a connected storefront website. Shrinivasaprasad worked on building both the consumer and enterprise experiences across the ecosystem.",
+          "overview": "FanciStore helps traditional local shops and boutiques move online smoothly. It is a SaaS e-commerce platform that pairs a customer shopping experience with dedicated store management tools.",
+          "technical": "At the product level, FanciStore cleanly separates three surfaces: the Boutique app for product discovery and shopping, the enterprise console for store owners, and the fancistore.in web platform connecting them. Internal backend services and payment details aren't listed here since only verified scope is shared.",
+          "title": "FanciStore"
+        },
+        "raitha-rakshe": {
+          "detailed": "Bringing multiple farming resources into a single mobile app makes technology easier to use in everyday agricultural work. Shrinivasaprasad collaborated closely in a two-person team across development, feature implementation, and testing through to Play Store release. Keep in mind this is a separate product from CropConnect.",
+          "overview": "Raitha Rakshe is an all-in-one mobile application created to bring practical digital services to farmers. It was co-developed at Turya Tech Solutions and successfully published on the Google Play Store.",
+          "technical": "The project spanned collaborative mobile application development, debugging, and release testing inside Turya Tech Solutions, culminating in a live Google Play Store listing.",
+          "title": "Raitha Rakshe"
+        },
+        "redflow": {
+          "detailed": "Rather than acting as a direct donor-matching site, RedFlow tracks actual blood bank stock levels and helps visitors locate nearby banks within a 50-kilometer radius. Inventory is clearly categorized as Available with 10 or more units, Limited with 1 to 9 units, or Out of Stock at 0 units. Shrinivasaprasad built the full-stack application end to end.",
+          "overview": "RedFlow—whose tagline is Connecting Blood, Saving Lives—is a web platform focused on blood bank inventory management, stock synchronization, and nearby availability tracking.",
+          "technical": "RedFlow runs on Python, Django, PostgreSQL, HTML, CSS, and JavaScript. Relational inventory records synchronize with stock updates, apply clear availability thresholds, and power location-based discovery across a 50-kilometer geographical radius.",
+          "title": "RedFlow"
+        }
+      },
+      "sections": {
+        "about": {
+          "detailed": "He enjoys working across the full stack—from designing backend logic and databases to crafting clean, responsive interfaces. Along with web development, he has a strong curiosity for what happens under the hood, exploring Linux internals, operating systems, networking, cybersecurity, and system design.",
+          "overview": "Here you'll get to know Shrinivasaprasad beyond the code. He is pursuing his Bachelor of Engineering in Computer Science at Tontadarya College of Engineering in Gadag, under VTU, and loves turning everyday problems into dependable software.",
+          "technical": "This section highlights his verified milestones: five featured projects, an active startup internship, hands-on product collaboration, and full-stack development experience—all editable directly through the admin dashboard.",
+          "title": "About Me"
+        },
+        "contact": {
+          "detailed": "He is based in Gadag, Karnataka, India, and you can email him directly at prasadshrinivas7@gmail.com or send a message using the form beside this panel.",
+          "overview": "Have an internship opportunity, project idea, or question? You can reach Shrinivasaprasad by email, phone, GitHub, LinkedIn, or the contact form right here.",
+          "technical": "Submitted messages are validated on the server via POST /api/contact with rate limiting, stored safely in SQLite for review inside the admin dashboard, and optionally forwarded by email when SMTP is configured.",
+          "title": "Contact"
+        },
+        "experience": {
+          "detailed": "As part of a lean two-member development team, he works closely on real applications from implementation through debugging and testing. His main contributions include DataStow, an enterprise data management platform, and Raitha Rakshe, a farmer-focused mobile app available on the Google Play Store.",
+          "overview": "This is where academic learning meets real product work. Shrinivasaprasad currently serves as a Software Developer Intern at Turya Tech Solutions, a startup building practical digital products.",
+          "technical": "Working in a small startup team means taking broad responsibility across feature implementation, troubleshooting issues, and verifying software quality. You can select DataStow or Raitha Rakshe right on the card to jump straight into their project showcases.",
+          "title": "Experience — Turya Tech Solutions"
+        },
+        "github": {
+          "detailed": "Each repository card displays the project name, primary language, last updated date, and a direct link so you can inspect the source code on GitHub.",
+          "overview": "Want to look directly at the code? This section connects to Shrinivasaprasad's public GitHub profile and highlights his recently updated repositories.",
+          "technical": "The Flask backend fetches public data from the official GitHub REST API through /api/github and caches responses in SQLite for 20 minutes to keep loads fast and stay within rate limits. No commit counts or activity metrics are fabricated.",
+          "title": "GitHub Activity"
+        },
+        "home": {
+          "detailed": "Feel free to explore at your own pace. From here, you can read about his background in Gadag, Karnataka, his startup internship, five featured software products, his core toolkit, ongoing learning tracks, GitHub repositories, resume, and contact details. Whenever you want a quick explanation, just scroll to a section and click me.",
+          "overview": "Welcome! I'm BYTE, your guide to Shrinivasaprasad Naduvinamani's portfolio. He is a Computer Science student, Software Developer Intern at Turya Tech Solutions, and a builder focused on practical web applications with Python, Django, Flask, and React.",
+          "technical": "This portfolio runs on a React, TypeScript, and Tailwind CSS frontend connected to a Python Flask API with SQLite storage. It also features a protected admin dashboard for updating the profile photo, resume PDF, projects, skills, and my own settings.",
+          "title": "Home — Introduction"
+        },
+        "learning": {
+          "detailed": "His study plan is organized into four tracks: Systems with Linux internals and operating systems; Networking with TCP/IP, CCNA concepts, Wireshark, and Nmap; Security with Security+ fundamentals, Burp Suite, OWASP ZAP, and CTF labs; and Development with Python, Django, system design, DSA, and open-source contributions.",
+          "overview": "Good engineers never stop studying. This section shares the core systems and security topics Shrinivasaprasad is actively exploring alongside his regular development work.",
+          "technical": "Everything listed here represents active, ongoing learning and hands-on lab practice rather than completed certifications or senior-level claims.",
+          "title": "Current Learning & Growth"
+        },
+        "philosophy": {
+          "detailed": "His guiding quote is simple: building my future, line by line. It reflects a steady commitment to consistency over motivation, learning something useful every day, and creating software that solves genuine, real-world problems.",
+          "overview": "Four words capture his approach to engineering: Dream, Build, Secure, and Impact.",
+          "technical": "That mindset connects day-to-day execution—code, debug, deploy, repeat—with long-term growth in systems architecture and security-conscious engineering.",
+          "title": "Developer Philosophy"
+        },
+        "projects": {
+          "detailed": "The lineup includes FanciStore for local retailers going online, DataStow for enterprise data management and analytics, Raitha Rakshe for farmers on Google Play, RedFlow for blood bank inventory tracking, and CropConnect, a separate marketplace where farmers and buyers trade through bidding and auctions.",
+          "overview": "You're looking at five distinct products spanning retail SaaS, enterprise data management, agricultural technology, and healthcare software.",
+          "technical": "Scroll to any project card and click me again—I'll switch context to that specific project and walk you through its purpose, workflows, verified tech stack, and Shrinivasaprasad's role.",
+          "title": "Featured Projects"
+        },
+        "resume": {
+          "detailed": "It brings together his Computer Science degree at TCE Gadag, his internship at Turya Tech Solutions, all five featured projects, his technical toolkit, and his college-level recognition for CropConnect.",
+          "overview": "Here is the full snapshot. You can preview Shrinivasaprasad's latest resume right on this page, open it in a new tab, or download a PDF copy.",
+          "technical": "The PDF streams directly from /api/resume/file with no-store caching, so whenever a newer resume is uploaded in the admin dashboard, both the viewer and the hero download button update immediately.",
+          "title": "Resume & Credentials"
+        },
+        "skills": {
+          "detailed": "To keep things honest and easy to scan, his skills are grouped cleanly into Programming, Backend Development, Frontend Development, Databases, Developer Tools, and AI Tools, without arbitrary percentage bars.",
+          "overview": "This toolkit brings together the technologies Shrinivasaprasad uses to build and ship applications, centered on Python, Django, Flask, JavaScript, React, PostgreSQL, and MongoDB.",
+          "technical": "Notice how the page separates his practical development stack from foundational areas he is actively studying, such as Linux internals, operating systems, networking, cybersecurity, system design, and data structures and algorithms.",
+          "title": "Technical Skills"
+        }
+      }
+    },
+    "idleFrequency": 1.0,
+    "interactiveMode": true,
+    "introDelayMs": 700,
+    "introMode": "click",
+    "messageCooldownMs": 2500,
+    "messages": {
+      "aboutExtra": "He's passionate about software development, backend engineering, Linux internals, networking, and building real-world applications.",
+      "aboutPrimary": "Meet the developer behind these projects!",
+      "aboutSecondary": "Someone who loves building things and understanding how technology works.",
+      "contactPrimary": "That's Shrinivasaprasad's world!",
+      "contactSecondary": "Have an interesting idea? Let's build something together.",
+      "contactSuccess": "Awesome! Your message has been sent!",
+      "experiencePrimary": "He's building real-world products at Turya Tech Solutions!",
+      "experienceSecondary": "Working as part of a two-member development team, contributing to product development, implementation, debugging, and testing.",
+      "githubPrimary": "Curious about the code? Check out his public GitHub repositories!",
+      "heroPrimary": "Hey there! I'm BYTE.",
+      "heroSecondary": "Click me anytime to explore Shrinivasaprasad's projects, experience, and skills!",
+      "learningPrimary": "Always learning. Always building.",
+      "learningSecondary": "Currently exploring Linux internals, operating systems, networking, cybersecurity, and system design.",
+      "philosophyPrimary": "Code. Debug. Deploy. Repeat!",
+      "philosophySecondary": "Building the future, line by line.",
+      "projects": {
+        "cropconnect": {
+          "primary": "Connecting farmers with buyers!",
+          "secondary": "CropConnect creates a digital marketplace with product bidding and auction functionality."
+        },
+        "datastow": {
+          "primary": "Working with data, building smarter solutions!",
+          "secondary": "DataStow focuses on enterprise data management and analytics."
+        },
+        "fancistore": {
+          "primary": "Let's take local businesses online!",
+          "secondary": "FanciStore helps traditional retailers, shops, and boutiques establish their online presence."
+        },
+        "raitha-rakshe": {
+          "primary": "Technology can make a real difference!",
+          "secondary": "Raitha Rakshe is an all-in-one digital platform developed for farmers."
+        },
+        "redflow": {
+          "primary": "Building technology with meaningful impact.",
+          "secondary": "RedFlow helps manage blood inventory and provides blood availability information."
+        }
+      },
+      "resumePrimary": "Need the full snapshot? Preview or download his latest resume PDF here!",
+      "skillsPrimary": "Here's his developer toolkit!",
+      "skillsSecondary": "Python, Django, Flask, JavaScript, React, PostgreSQL, MongoDB, and more."
+    },
+    "movementMode": "flight",
+    "pronunciationDictionary": [
+      {
+        "ipa": "",
+        "note": "Edit to match your exact spoken pronunciation",
+        "pronunciation": "Shrinivasaprasad Naduvinamani",
+        "term": "Shrinivasaprasad Naduvinamani"
+      },
+      {
+        "ipa": "",
+        "note": "Retail SaaS platform",
+        "pronunciation": "Fancy Store",
+        "term": "FanciStore"
+      },
+      {
+        "ipa": "",
+        "note": "Enterprise data platform",
+        "pronunciation": "Data Stow",
+        "term": "DataStow"
+      },
+      {
+        "ipa": "",
+        "note": "Farmer mobile app (edit syllables if needed)",
+        "pronunciation": "Raitha Rakshe",
+        "term": "Raitha Rakshe"
+      },
+      {
+        "ipa": "",
+        "note": "Blood bank management system",
+        "pronunciation": "Red Flow",
+        "term": "RedFlow"
+      },
+      {
+        "ipa": "",
+        "note": "Agricultural bidding marketplace",
+        "pronunciation": "Crop Connect",
+        "term": "CropConnect"
+      },
+      {
+        "ipa": "",
+        "note": "Internship startup",
+        "pronunciation": "Turya Tech Solutions",
+        "term": "Turya Tech Solutions"
+      },
+      {
+        "ipa": "",
+        "note": "Relational database",
+        "pronunciation": "Postgres Q L",
+        "term": "PostgreSQL"
+      },
+      {
+        "ipa": "",
+        "note": "NoSQL database",
+        "pronunciation": "Mongo D B",
+        "term": "MongoDB"
+      },
+      {
+        "ipa": "",
+        "note": "Web language",
+        "pronunciation": "Java Script",
+        "term": "JavaScript"
+      },
+      {
+        "ipa": "",
+        "note": "Code hosting",
+        "pronunciation": "Git Hub",
+        "term": "GitHub"
+      },
+      {
+        "ipa": "",
+        "note": "Visvesvaraya Technological University",
+        "pronunciation": "V T U",
+        "term": "VTU"
+      },
+      {
+        "ipa": "",
+        "note": "Python web framework",
+        "pronunciation": "Jango",
+        "term": "Django"
+      },
+      {
+        "ipa": "",
+        "note": "Primary language",
+        "pronunciation": "Python",
+        "term": "Python"
+      },
+      {
+        "ipa": "",
+        "note": "Python micro-framework",
+        "pronunciation": "Flask",
+        "term": "Flask"
+      },
+      {
+        "ipa": "",
+        "note": "UI library",
+        "pronunciation": "React",
+        "term": "React"
+      },
+      {
+        "ipa": "",
+        "note": "Operating system",
+        "pronunciation": "Lin-ucks",
+        "term": "Linux"
+      }
+    ],
+    "sectionAnimations": true,
+    "speechBubbles": false,
+    "speechDurationMs": 6000,
+    "voice": {
+      "enabled": true,
+      "preferredVoice": "",
+      "rate": 0.96,
+      "volume": 0.9
+    }
+  },
+  "certifications": [
+    {
+      "details": "Recognized for designing and developing the CropConnect farmer-buyer agricultural bidding platform.",
+      "displayOrder": 1,
+      "id": 1,
+      "issuer": "Tontadarya College of Engineering, Gadag",
+      "title": "College-level Certification for CropConnect Project",
+      "year": ""
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering (B.E.) — Computer Science and Engineering",
+      "details": "Focusing on core computer science foundations, software engineering, full-stack web development, databases, operating systems, and computer networking.",
+      "displayOrder": 1,
+      "duration": "2023 – 2027 (Pursuing)",
+      "id": 1,
+      "institution": "Tontadarya College of Engineering, Gadag",
+      "university": "Visvesvaraya Technological University (VTU)"
+    }
+  ],
+  "experiences": [
+    {
+      "company": "Turya Tech Solutions",
+      "companySummary": "Turya Tech Solutions is a technology startup focused on developing software products and digital solutions. Working as part of a two-member development team, I contribute directly to product development and implementation.",
+      "createdAt": "2026-12-24T09:02:58.075270+00:00",
+      "displayOrder": 1,
+      "duration": "2026 – Present",
+      "id": 1,
+      "linkedProjectSlugs": [
+        "datastow",
+        "raitha-rakshe"
+      ],
+      "location": "Startup Product Team",
+      "responsibilities": [
+        "Co-developed software products in a startup environment as part of a two-member development team.",
+        "Contributed to DataStow, an enterprise-oriented data management and analytics platform.",
+        "Co-developed Raitha Rakshe, an all-in-one digital application for farmers, published on Google Play Store.",
+        "Worked on application development and feature implementation.",
+        "Participated in debugging and software testing.",
+        "Contributed to building practical software solutions."
+      ],
+      "role": "Software Developer Intern",
+      "updatedAt": "2026-12-24T09:02:58.075270+00:00"
+    }
+  ],
+  "learningTopics": [
+    {
+      "category": "DEVELOPMENT",
+      "description": "Deepening backend architecture, REST APIs, database modeling, and testing patterns.",
+      "displayOrder": 1,
+      "focusLevel": "Active Building",
+      "id": 12,
+      "title": "Python & Django"
+    },
+    {
+      "category": "DEVELOPMENT",
+      "description": "Strengthening algorithmic thinking and complexity analysis consistently.",
+      "displayOrder": 2,
+      "focusLevel": "Daily Practice",
+      "id": 13,
+      "title": "Data Structures & Algorithms"
+    },
+    {
+      "category": "DEVELOPMENT",
+      "description": "Learning scalability, caching, queues, reliability, and maintainable service design.",
+      "displayOrder": 3,
+      "focusLevel": "Ongoing Study",
+      "id": 14,
+      "title": "System Design"
+    },
+    {
+      "category": "DEVELOPMENT",
+      "description": "Reading real codebases and aiming to contribute meaningful improvements over time.",
+      "displayOrder": 4,
+      "focusLevel": "Goal",
+      "id": 15,
+      "title": "Open-Source Contributions"
+    },
+    {
+      "category": "NETWORKING",
+      "description": "Packet flow, DNS, HTTP/HTTPS, routing, subnetting, and transport protocols.",
+      "displayOrder": 1,
+      "focusLevel": "Ongoing Study",
+      "id": 4,
+      "title": "TCP/IP & Networking Fundamentals"
+    },
+    {
+      "category": "NETWORKING",
+      "description": "Structured study of switching, routing, VLANs, and network diagnostics.",
+      "displayOrder": 2,
+      "focusLevel": "Study Track",
+      "id": 5,
+      "title": "CCNA-level Networking Concepts"
+    },
+    {
+      "category": "NETWORKING",
+      "description": "Inspecting real packet captures to understand protocols and debug traffic.",
+      "displayOrder": 3,
+      "focusLevel": "Hands-on Labs",
+      "id": 6,
+      "title": "Wireshark"
+    },
+    {
+      "category": "NETWORKING",
+      "description": "Network discovery and service enumeration fundamentals in authorized labs.",
+      "displayOrder": 4,
+      "focusLevel": "Hands-on Labs",
+      "id": 7,
+      "title": "Nmap"
+    },
+    {
+      "category": "SECURITY",
+      "description": "Core cybersecurity principles covering threats, cryptography, access control, and defense.",
+      "displayOrder": 1,
+      "focusLevel": "Study Track",
+      "id": 8,
+      "title": "Security+ Concepts"
+    },
+    {
+      "category": "SECURITY",
+      "description": "Authentication flows, OWASP risks, input validation, and building safer backends.",
+      "displayOrder": 2,
+      "focusLevel": "Ongoing Study",
+      "id": 9,
+      "title": "Web & API Security"
+    },
+    {
+      "category": "SECURITY",
+      "description": "Learning web proxy testing and vulnerability inspection in controlled lab setups.",
+      "displayOrder": 3,
+      "focusLevel": "Hands-on Labs",
+      "id": 10,
+      "title": "Burp Suite & OWASP ZAP"
+    },
+    {
+      "category": "SECURITY",
+      "description": "Solving practical Capture The Flag exercises to sharpen problem-solving instincts.",
+      "displayOrder": 4,
+      "focusLevel": "Practice",
+      "id": 11,
+      "title": "CTF Challenges & Technical Labs"
+    },
+    {
+      "category": "SYSTEMS",
+      "description": "Understanding processes, memory, filesystems, permissions, and how Linux operates under the hood.",
+      "displayOrder": 1,
+      "focusLevel": "Ongoing Study",
+      "id": 1,
+      "title": "Linux Internals"
+    },
+    {
+      "category": "SYSTEMS",
+      "description": "Scheduling, concurrency, deadlocks, virtual memory, and core OS concepts.",
+      "displayOrder": 2,
+      "focusLevel": "Ongoing Study",
+      "id": 2,
+      "title": "Operating Systems"
+    },
+    {
+      "category": "SYSTEMS",
+      "description": "Tracing how applications interact with the kernel, syscalls, and hardware resources.",
+      "displayOrder": 3,
+      "focusLevel": "Exploring",
+      "id": 3,
+      "title": "System Internals"
+    }
+  ],
+  "profile": {
+    "aboutHeading": "More Than Just Writing Code.",
+    "aboutInterests": [
+      "Software Engineering",
+      "Backend Development",
+      "Full-Stack Development",
+      "Linux Internals",
+      "Operating Systems",
+      "Computer Networking",
+      "Cybersecurity",
+      "System Design",
+      "Database Management",
+      "Open-Source Technologies"
+    ],
+    "aboutParagraphs": [
+      "I am a Computer Science Engineering student with practical experience in software development, product development, and application testing. I enjoy building complete applications, from backend architecture and database design to frontend implementation.",
+      "I have worked on multiple real-world products and academic projects, including e-commerce platforms, enterprise data management solutions, agricultural applications, and healthcare-related software.",
+      "My primary development ecosystem revolves around Python, Django, Flask, JavaScript, React, and databases. Beyond application development, I enjoy understanding how systems work internally — exploring Linux internals, networking, cybersecurity, and system architecture."
+    ],
+    "aboutStats": [
+      {
+        "detail": "SaaS, enterprise, agri-tech & healthcare",
+        "label": "Featured Projects",
+        "value": "5"
+      },
+      {
+        "detail": "Turya Tech Solutions (2026 – Present)",
+        "label": "Startup Internship",
+        "value": "1"
+      },
+      {
+        "detail": "Co-developed DataStow & Raitha Rakshe",
+        "label": "Product Teams",
+        "value": "2+"
+      },
+      {
+        "detail": "Python, Django, Flask, React & DBs",
+        "label": "Development Focus",
+        "value": "Full-Stack"
+      }
+    ],
+    "email": "prasadshrinivas7@gmail.com",
+    "footerSignature": "Designed & Built with curiosity.",
+    "footerTagline": "Building products, learning systems, and solving real-world problems.",
+    "fullName": "Shrinivasaprasad Naduvinamani",
+    "githubUrl": "https://github.com/Shrinivasaprasad-N",
+    "heroEyebrow": "SOFTWARE DEVELOPER | PRODUCT BUILDER",
+    "heroHeadingLines": [
+      "Building Products.",
+      "Solving Problems.",
+      "Engineering the Future."
+    ],
+    "heroHighlightWords": [
+      "Products.",
+      "Future."
+    ],
+    "heroIntro": "Hi, I'm Shrinivasaprasad — a Computer Science Engineering student and software developer passionate about building real-world applications, developing products, and understanding the technology behind modern systems.",
+    "identities": [
+      "Software Developer",
+      "Full-Stack Developer",
+      "Python Developer",
+      "Product Developer",
+      "Computer Science & Engineering Student"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/shrinivasaprasad-naduvinamani-365212299",
+    "location": "Gadag, Karnataka, India",
+    "monogram": "SN.",
+    "philosophyHeading": "Dream. Build. Secure. Impact.",
+    "philosophyPrinciples": [
+      {
+        "note": "Practical engineering through continuous iteration.",
+        "title": "Code. Debug. Deploy. Repeat."
+      },
+      {
+        "note": "Steady daily progress compounds into strong fundamentals.",
+        "title": "Be better than yesterday."
+      },
+      {
+        "note": "From backend systems to networking and security internals.",
+        "title": "Learn something new every day."
+      },
+      {
+        "note": "Learning sticks best when applied to real software.",
+        "title": "Solve problems and build skills."
+      },
+      {
+        "note": "Showing up steadily matters more than short bursts.",
+        "title": "Consistency over motivation."
+      },
+      {
+        "note": "Software is meaningful when people can rely on it.",
+        "title": "Build things that create real-world impact."
+      }
+    ],
+    "philosophyQuote": "Building my future, line by line.",
+    "phone": "+91 8431142622",
+    "primaryTitle": "Software Developer & Product Builder",
+    "profilePhotoOriginal": "Shrini's Pic.jpeg",
+    "profilePhotoUpdatedAt": "2026-12-24T09:02:58.075270+00:00",
+    "profilePhotoUrl": "./assets/profile.jpeg",
+    "seoDescription": "Personal portfolio of Shrinivasaprasad Naduvinamani, a software developer and product builder specializing in Python, Django, Flask, React, and real-world software solutions.",
+    "seoTitle": "Shrinivasaprasad Naduvinamani | Software Developer & Product Builder",
+    "shortName": "Shrinivasaprasad N.",
+    "updatedAt": "2026-12-24T09:02:58.075270+00:00"
+  },
+  "projects": [
+    {
+      "category": "SaaS | E-Commerce | Full-Stack Development",
+      "contributions": [
+        "Developed an e-commerce solution tailored to local retailers and boutiques.",
+        "Implemented separate consumer and enterprise workflows for shopping and store operations.",
+        "Built an integrated product ecosystem connecting the Boutique app, enterprise app, and website."
+      ],
+      "createdAt": "2026-12-24T09:02:58.075270+00:00",
+      "description": "FanciStore is a SaaS-based e-commerce platform that helps traditional offline retailers, local shops, and boutiques establish an online presence, sell products to customers, and manage their businesses through an integrated ecosystem of a consumer shopping app, enterprise store-management app, and website.",
+      "displayOrder": 1,
+      "features": [
+        "E-commerce solution helping traditional offline retailers digitize their businesses",
+        "Separate consumer and enterprise experiences for online shopping and store management",
+        "Consumer shopping application named Boutique",
+        "Enterprise application built for shop owners",
+        "Online product discovery, catalog browsing, and shopping experience",
+        "Digital store management inside an integrated website and app ecosystem"
+      ],
+      "githubUrl": "",
+      "highlights": [
+        "3-part ecosystem: Boutique App · Enterprise App · Web Storefront",
+        "Live domain: fancistore.in"
+      ],
+      "id": 1,
+      "isFeatured": true,
+      "liveLabel": "Visit Live Website",
+      "liveUrl": "https://fancistore.in",
+      "playStoreUrl": "",
+      "screenshotOriginal": null,
+      "screenshotUrl": null,
+      "slug": "fancistore",
+      "statusBadge": "SaaS Product",
+      "subtitle": "SaaS E-Commerce Platform",
+      "tagline": "Digitizing local retailers, shops, and boutiques with an integrated commerce ecosystem.",
+      "techStack": [
+        "SaaS Architecture",
+        "Consumer App (Boutique)",
+        "Enterprise App",
+        "Web Platform",
+        "E-Commerce"
+      ],
+      "title": "FanciStore",
+      "updatedAt": "2026-12-24T09:02:58.075270+00:00",
+      "visualTheme": "fancistore"
+    },
+    {
+      "category": "Enterprise Software | Data Management | Analytics",
+      "contributions": [
+        "Co-developed the platform as part of the Turya Tech Solutions startup team.",
+        "Contributed to product development and feature implementation.",
+        "Participated in debugging, software testing, and practical data management solutions."
+      ],
+      "createdAt": "2026-12-24T09:02:58.075270+00:00",
+      "description": "DataStow is an enterprise-oriented data management and analytics platform designed for large MNCs and data-driven organizations. It focuses on helping teams manage, organize, retrieve, and analyze their data reliably at scale.",
+      "displayOrder": 2,
+      "features": [
+        "Enterprise-oriented data and document management architecture",
+        "Structured organization, retrieval, and analysis of organizational data",
+        "Practical workflows built for large MNCs and data-driven teams",
+        "Iterative feature development backed by debugging and software testing"
+      ],
+      "githubUrl": "",
+      "highlights": [
+        "Selected for the final round of the Elevate Karnataka program (results awaited as of latest resume)",
+        "Built at Turya Tech Solutions"
+      ],
+      "id": 2,
+      "isFeatured": true,
+      "liveLabel": "Visit DataStow",
+      "liveUrl": "https://getdatastow.com",
+      "playStoreUrl": "",
+      "screenshotOriginal": null,
+      "screenshotUrl": null,
+      "slug": "datastow",
+      "statusBadge": "Elevate Karnataka Finalist",
+      "subtitle": "Enterprise Data Management & Analytics",
+      "tagline": "Helping data-driven organizations manage, organize, retrieve, and analyze enterprise data.",
+      "techStack": [
+        "Enterprise Data Platform",
+        "Data Management",
+        "Analytics",
+        "Software Testing",
+        "Product Development"
+      ],
+      "title": "DataStow",
+      "updatedAt": "2026-12-24T09:02:58.075270+00:00",
+      "visualTheme": "datastow"
+    },
+    {
+      "category": "Agriculture Technology | Mobile Application",
+      "contributions": [
+        "Co-developed the application as part of the Turya Tech Solutions two-member dev team.",
+        "Participated in application development and feature implementation.",
+        "Contributed to testing and delivering a practical solution for the agricultural community."
+      ],
+      "createdAt": "2026-12-24T09:02:58.075270+00:00",
+      "description": "Raitha Rakshe is an all-in-one digital platform developed to provide multiple services and practical solutions for farmers. Co-developed at Turya Tech Solutions and successfully published on the Google Play Store.",
+      "displayOrder": 3,
+      "features": [
+        "Unified digital application designed around farmer workflows",
+        "Multiple practical agricultural services in a single mobile experience",
+        "Built and tested collaboratively in a lean startup team",
+        "Successfully published on Google Play Store"
+      ],
+      "githubUrl": "",
+      "highlights": [
+        "Successfully published on Google Play Store",
+        "Built at Turya Tech Solutions"
+      ],
+      "id": 3,
+      "isFeatured": true,
+      "liveLabel": "Visit Live Website",
+      "liveUrl": "",
+      "playStoreUrl": "",
+      "screenshotOriginal": null,
+      "screenshotUrl": null,
+      "slug": "raitha-rakshe",
+      "statusBadge": "Published on Play Store",
+      "subtitle": "All-in-One Farmer Application",
+      "tagline": "A unified digital platform bringing essential services and solutions to farmers.",
+      "techStack": [
+        "Mobile Application",
+        "AgriTech",
+        "Product Development",
+        "Testing",
+        "Google Play Store"
+      ],
+      "title": "Raitha Rakshe",
+      "updatedAt": "2026-12-24T09:02:58.075270+00:00",
+      "visualTheme": "raitha-rakshe"
+    },
+    {
+      "category": "Healthcare Technology | Blood Bank Management",
+      "contributions": [
+        "Designed and developed the full-stack application with Python, Django, and PostgreSQL.",
+        "Implemented inventory tracking, stock synchronization, and availability status logic.",
+        "Built location-based nearby blood bank discovery with a 50 km radius."
+      ],
+      "createdAt": "2026-12-24T09:02:58.075270+00:00",
+      "description": "RedFlow is a web-based blood bank management platform designed to manage blood inventory and provide accurate blood stock availability information. Rather than direct donor matching, it focuses on blood bank inventory synchronization, clear availability status tracking, and nearby blood bank discovery within a 50 km radius.",
+      "displayOrder": 4,
+      "features": [
+        "Blood bank inventory management and stock synchronization",
+        "Availability classification: Available (10+ units), Limited (1–9 units), Out of Stock (0 units)",
+        "Nearby blood bank discovery using a 50 km geographical radius",
+        "Structured blood stock status tracking and inventory updates"
+      ],
+      "githubUrl": "",
+      "highlights": [
+        "Available: 10+ units · Limited: 1–9 units · Out of Stock: 0 units",
+        "50 km geographical discovery radius"
+      ],
+      "id": 4,
+      "isFeatured": true,
+      "liveLabel": "Visit Live Website",
+      "liveUrl": "",
+      "playStoreUrl": "",
+      "screenshotOriginal": null,
+      "screenshotUrl": null,
+      "slug": "redflow",
+      "statusBadge": "Full-Stack Project",
+      "subtitle": "Blood Bank Management System",
+      "tagline": "Connecting Blood. Saving Lives.",
+      "techStack": [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "title": "RedFlow",
+      "updatedAt": "2026-12-24T09:02:58.075270+00:00",
+      "visualTheme": "redflow"
+    },
+    {
+      "category": "AgriTech | Marketplace | Bidding Platform",
+      "contributions": [
+        "Built using Python, Flask, MongoDB, HTML, CSS, and JavaScript.",
+        "Implemented farmer and buyer workflows, bidding, and auction logic.",
+        "Earned a college-level certification for the CropConnect project."
+      ],
+      "createdAt": "2026-12-24T09:02:58.075270+00:00",
+      "description": "CropConnect is a web platform connecting farmers directly with buyers through a digital agricultural marketplace featuring structured farmer and buyer workflows, agricultural product listings, bidding, and auction functionality. (Distinct from Raitha Rakshe.)",
+      "displayOrder": 5,
+      "features": [
+        "Separate farmer and buyer workflows for direct marketplace interaction",
+        "Agricultural product listing management",
+        "Product bidding and auction functionality",
+        "Document-oriented backend backed by MongoDB and Flask"
+      ],
+      "githubUrl": "",
+      "highlights": [
+        "College-level Certification for CropConnect Project",
+        "Separate marketplace project distinct from Raitha Rakshe"
+      ],
+      "id": 5,
+      "isFeatured": true,
+      "liveLabel": "Visit Live Website",
+      "liveUrl": "",
+      "playStoreUrl": "",
+      "screenshotOriginal": null,
+      "screenshotUrl": null,
+      "slug": "cropconnect",
+      "statusBadge": "Certified Project",
+      "subtitle": "Farmer-Buyer Bidding Platform",
+      "tagline": "Connecting farmers directly with buyers through a transparent agricultural marketplace.",
+      "techStack": [
+        "Python",
+        "Flask",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "title": "CropConnect",
+      "updatedAt": "2026-12-24T09:02:58.075270+00:00",
+      "visualTheme": "cropconnect"
+    }
+  ],
+  "skills": [
+    {
+      "category": "AI Tools",
+      "displayOrder": 1,
+      "iconKey": "sparkles",
+      "id": 32,
+      "name": "ChatGPT",
+      "note": "Workflow & research",
+      "skillType": "tool"
+    },
+    {
+      "category": "AI Tools",
+      "displayOrder": 2,
+      "iconKey": "search",
+      "id": 33,
+      "name": "Perplexity",
+      "note": "Technical research",
+      "skillType": "tool"
+    },
+    {
+      "category": "AI Tools",
+      "displayOrder": 3,
+      "iconKey": "sparkles",
+      "id": 34,
+      "name": "Gemini",
+      "note": "Engineering assistance",
+      "skillType": "tool"
+    },
+    {
+      "category": "Additional Technical Interests",
+      "displayOrder": 1,
+      "iconKey": "cpu",
+      "id": 23,
+      "name": "Linux Internals",
+      "note": "Exploring",
+      "skillType": "interest"
+    },
+    {
+      "category": "Additional Technical Interests",
+      "displayOrder": 2,
+      "iconKey": "cpu",
+      "id": 24,
+      "name": "Operating Systems",
+      "note": "Exploring",
+      "skillType": "interest"
+    },
+    {
+      "category": "Additional Technical Interests",
+      "displayOrder": 3,
+      "iconKey": "network",
+      "id": 25,
+      "name": "Computer Networking",
+      "note": "Exploring",
+      "skillType": "interest"
+    },
+    {
+      "category": "Additional Technical Interests",
+      "displayOrder": 4,
+      "iconKey": "shield",
+      "id": 26,
+      "name": "Cybersecurity",
+      "note": "Exploring",
+      "skillType": "interest"
+    },
+    {
+      "category": "Additional Technical Interests",
+      "displayOrder": 5,
+      "iconKey": "gitbranch",
+      "id": 27,
+      "name": "System Design",
+      "note": "Exploring",
+      "skillType": "interest"
+    },
+    {
+      "category": "Additional Technical Interests",
+      "displayOrder": 6,
+      "iconKey": "braces",
+      "id": 28,
+      "name": "Data Structures & Algorithms",
+      "note": "Practicing",
+      "skillType": "interest"
+    },
+    {
+      "category": "Additional Technical Interests",
+      "displayOrder": 7,
+      "iconKey": "api",
+      "id": 29,
+      "name": "API Development",
+      "note": "Building",
+      "skillType": "interest"
+    },
+    {
+      "category": "Additional Technical Interests",
+      "displayOrder": 8,
+      "iconKey": "check",
+      "id": 30,
+      "name": "Software Testing",
+      "note": "Practical",
+      "skillType": "interest"
+    },
+    {
+      "category": "Additional Technical Interests",
+      "displayOrder": 9,
+      "iconKey": "globe",
+      "id": 31,
+      "name": "Open-Source Technologies",
+      "note": "Exploring",
+      "skillType": "interest"
+    },
+    {
+      "category": "Backend Development",
+      "displayOrder": 1,
+      "iconKey": "server",
+      "id": 7,
+      "name": "Django",
+      "note": "Full-stack web apps",
+      "skillType": "practical"
+    },
+    {
+      "category": "Backend Development",
+      "displayOrder": 2,
+      "iconKey": "flask",
+      "id": 8,
+      "name": "Flask",
+      "note": "APIs & web platforms",
+      "skillType": "practical"
+    },
+    {
+      "category": "Backend Development",
+      "displayOrder": 3,
+      "iconKey": "api",
+      "id": 9,
+      "name": "REST API Development",
+      "note": "JSON endpoints & CRUD",
+      "skillType": "practical"
+    },
+    {
+      "category": "Backend Development",
+      "displayOrder": 4,
+      "iconKey": "layers",
+      "id": 10,
+      "name": "Backend Application Development",
+      "note": "Architecture & testing",
+      "skillType": "practical"
+    },
+    {
+      "category": "Databases",
+      "displayOrder": 1,
+      "iconKey": "db",
+      "id": 16,
+      "name": "PostgreSQL",
+      "note": "Relational database",
+      "skillType": "practical"
+    },
+    {
+      "category": "Databases",
+      "displayOrder": 2,
+      "iconKey": "mongo",
+      "id": 17,
+      "name": "MongoDB",
+      "note": "NoSQL document store",
+      "skillType": "practical"
+    },
+    {
+      "category": "Databases",
+      "displayOrder": 3,
+      "iconKey": "table",
+      "id": 18,
+      "name": "SQL",
+      "note": "Schema & querying",
+      "skillType": "practical"
+    },
+    {
+      "category": "Developer Tools",
+      "displayOrder": 1,
+      "iconKey": "git",
+      "id": 19,
+      "name": "Git",
+      "note": "Version control",
+      "skillType": "practical"
+    },
+    {
+      "category": "Developer Tools",
+      "displayOrder": 2,
+      "iconKey": "github",
+      "id": 20,
+      "name": "GitHub",
+      "note": "Collaboration & repos",
+      "skillType": "practical"
+    },
+    {
+      "category": "Developer Tools",
+      "displayOrder": 3,
+      "iconKey": "terminal",
+      "id": 21,
+      "name": "Linux",
+      "note": "CLI & dev environment",
+      "skillType": "practical"
+    },
+    {
+      "category": "Developer Tools",
+      "displayOrder": 4,
+      "iconKey": "vscode",
+      "id": 22,
+      "name": "Visual Studio Code",
+      "note": "Primary editor",
+      "skillType": "practical"
+    },
+    {
+      "category": "Frontend Development",
+      "displayOrder": 1,
+      "iconKey": "react",
+      "id": 11,
+      "name": "React",
+      "note": "Component UIs",
+      "skillType": "practical"
+    },
+    {
+      "category": "Frontend Development",
+      "displayOrder": 2,
+      "iconKey": "html",
+      "id": 12,
+      "name": "HTML5",
+      "note": "Accessible structure",
+      "skillType": "practical"
+    },
+    {
+      "category": "Frontend Development",
+      "displayOrder": 3,
+      "iconKey": "css",
+      "id": 13,
+      "name": "CSS3",
+      "note": "Modern styling",
+      "skillType": "practical"
+    },
+    {
+      "category": "Frontend Development",
+      "displayOrder": 4,
+      "iconKey": "js",
+      "id": 14,
+      "name": "JavaScript (ES6+)",
+      "note": "Interactive logic",
+      "skillType": "practical"
+    },
+    {
+      "category": "Frontend Development",
+      "displayOrder": 5,
+      "iconKey": "smartphone",
+      "id": 15,
+      "name": "Responsive Web Design",
+      "note": "Mobile-first UX",
+      "skillType": "practical"
+    },
+    {
+      "category": "Programming",
+      "displayOrder": 1,
+      "iconKey": "code",
+      "id": 1,
+      "name": "Python",
+      "note": "Primary language",
+      "skillType": "practical"
+    },
+    {
+      "category": "Programming",
+      "displayOrder": 2,
+      "iconKey": "js",
+      "id": 2,
+      "name": "JavaScript",
+      "note": "Web applications",
+      "skillType": "practical"
+    },
+    {
+      "category": "Programming",
+      "displayOrder": 3,
+      "iconKey": "html",
+      "id": 3,
+      "name": "HTML",
+      "note": "Semantic markup",
+      "skillType": "practical"
+    },
+    {
+      "category": "Programming",
+      "displayOrder": 4,
+      "iconKey": "css",
+      "id": 4,
+      "name": "CSS",
+      "note": "Responsive layouts",
+      "skillType": "practical"
+    },
+    {
+      "category": "Programming",
+      "displayOrder": 5,
+      "iconKey": "db",
+      "id": 5,
+      "name": "SQL",
+      "note": "Relational queries",
+      "skillType": "practical"
+    },
+    {
+      "category": "Programming",
+      "displayOrder": 6,
+      "iconKey": "cpp",
+      "id": 6,
+      "name": "C++",
+      "note": "Foundational knowledge",
+      "skillType": "foundational"
+    }
+  ]
+}

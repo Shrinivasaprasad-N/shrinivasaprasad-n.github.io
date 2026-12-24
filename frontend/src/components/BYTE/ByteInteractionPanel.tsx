@@ -564,7 +564,9 @@ export function ByteInteractionPanel({
                       <p className="font-mono text-[9px] text-navy/55">
                         {ttsStatus.configured
                           ? `Voice: ${ttsStatus.activeProvider} neural TTS`
-                          : 'Voice: browser fallback (configure Azure/ElevenLabs/Google in backend/.env for neural en-IN voice)'}
+                          : import.meta.env.VITE_STATIC_MODE === 'true'
+                            ? 'Voice: browser speech with pronunciation tuning'
+                            : 'Voice: browser fallback (configure Azure/ElevenLabs/Google in backend/.env for neural en-IN voice)'}
                       </p>
                     )}
                   </div>
